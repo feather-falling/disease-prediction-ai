@@ -1,0 +1,61 @@
+Disease,Symptom,Weight,Disease_Threshold
+Myocardial Infarction (Heart Attack),chest pain,50,100
+Myocardial Infarction (Heart Attack),shortness of breath,20,100
+Myocardial Infarction (Heart Attack),pain radiating to left arm or jaw,40,100
+Myocardial Infarction (Heart Attack),profuse sweating (diaphoresis),20,100
+Myocardial Infarction (Heart Attack),nausea or vomiting,10,100
+Myocardial Infarction (Heart Attack),lightheadedness or dizziness,10,100
+Ischemic Stroke,sudden numbness or weakness in face or arm,50,100
+Ischemic Stroke,sudden confusion or trouble speaking,30,100
+Ischemic Stroke,sudden trouble seeing in one or both eyes,20,100
+Ischemic Stroke,sudden severe headache,20,100
+Ischemic Stroke,sudden trouble walking or loss of balance,20,100
+COVID-19,new loss of taste or smell,40,100
+COVID-19,shortness of breath,30,100
+COVID-19,fever or chills,20,100
+COVID-19,cough,20,100
+COVID-19,muscle or body aches,10,100
+COVID-19,fatigue,10,100
+COVID-19,sore throat,10,100
+Influenza (Flu),fever or chills,30,100
+Influenza (Flu),muscle or body aches,30,100
+Influenza (Flu),cough,20,100
+Influenza (Flu),headache,15,100
+Influenza (Flu),fatigue,15,100
+Influenza (Flu),sore throat,10,100
+Influenza (Flu),runny or stuffy nose,10,100
+Common Cold,runny or stuffy nose,40,100
+Common Cold,sore throat,30,100
+Common Cold,sneezing,20,100
+Common Cold,cough,20,100
+Common Cold,mild body aches,10,100
+Common Cold,mild headache,10,100
+Dengue Fever,high fever (sudden onset),40,100
+Dengue Fever,severe joint and muscle pain,30,100
+Dengue Fever,pain behind the eyes (retro-orbital),30,100
+Dengue Fever,severe headache,20,100
+Dengue Fever,skin rash,20,100
+Dengue Fever,mild bleeding (nose or gums),20,100
+Acute Appendicitis,sudden pain on the right side of the lower abdomen,50,100
+Acute Appendicitis,sudden pain around navel shifting to right abdomen,30,100
+Acute Appendicitis,nausea and vomiting,20,100
+Acute Appendicitis,loss of appetite,20,100
+Acute Appendicitis,low-grade fever,10,100
+Acute Appendicitis,abdominal bloating,10,100
+Asthma Exacerbation,wheezing when exhaling,40,100
+Asthma Exacerbation,shortness of breath,40,100
+Asthma Exacerbation,chest tightness or pain,20,100
+Asthma Exacerbation,coughing spells,20,100
+Malaria,fever (often high and swinging),40,100
+Malaria,shaking chills,30,100
+Malaria,profuse sweating (diaphoresis),20,100
+Malaria,headache,15,100
+Malaria,nausea or vomiting,15,100
+Malaria,fatigue,10,100
+Tuberculosis (Pulmonary),coughing that lasts three or more weeks,50,100
+Tuberculosis (Pulmonary),coughing up blood (hemoptysis),40,100
+Tuberculosis (Pulmonary),night sweats,20,100
+Tuberculosis (Pulmonary),unintentional weight loss,20,100
+Tuberculosis (Pulmonary),chest pain,20,100
+Tuberculosis (Pulmonary),fever or chills,10,100
+Tuberculosis (Pulmonary),fatigue,10,100
